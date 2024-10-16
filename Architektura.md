@@ -27,7 +27,7 @@
 ##UC 31 - Wyświetlenie listy zamówień 
 ![UC 31 - Wyswietlenie listy zamowien](https://github.com/user-attachments/assets/0008ca85-e02e-46f2-923e-7bc95a7543bc)
 
-##UC 32 - Wyświetlenie zamów
+##UC 32 - Wyświetlenie zamówień historycznych
 ![UC 32 - Wyswietlenie zamowien historycznych](https://github.com/user-attachments/assets/bceb2f58-605a-42b7-8278-17be1076dbd5)
-ień historycznych
+
  
