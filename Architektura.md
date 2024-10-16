@@ -3,7 +3,7 @@
 
 # Architektura logiczna - struktura
 ![Components](https://github.com/user-attachments/assets/6af6e65f-520f-4842-b996-9e7a79e06755)
-![ComponentInterfaces](https://github.com/user-attachments/assets/12c8568f-8f49-45a0-b9f8-5b345db44ffd)
+![ComponentInterfaces](https://github.com/user-attachments/assets/cba8c990-1b83-4e2a-aa57-4b19956e1a2d)
 
 # Architektura logiczna - dynamika
 ## UC 34 - Zmienienie statusu zamówienia
@@ -20,3 +20,14 @@
 
 ##UC 29 - Dodanie nowego posiłku
 ![UC 29 - Dodanie nowego posiłku](https://github.com/user-attachments/assets/460e6a8e-a5ab-452b-8ac6-00f69fc7a312)
+
+##UC 30 - Edycja istniejącego posiłku
+![UC 30 - Edycja istniejacego posilku](https://github.com/user-attachments/assets/dac5ee51-3bef-4e21-aa49-b51596d64de5)
+
+##UC 31 - Wyświetlenie listy zamówień 
+![UC 31 - Wyswietlenie listy zamowien](https://github.com/user-attachments/assets/0008ca85-e02e-46f2-923e-7bc95a7543bc)
+
+##UC 32 - Wyświetlenie zamów
+![UC 32 - Wyswietlenie zamowien historycznych](https://github.com/user-attachments/assets/bceb2f58-605a-42b7-8278-17be1076dbd5)
+ień historycznych
+ 
