@@ -2,32 +2,33 @@
 ![Deployment](https://github.com/user-attachments/assets/b17fc376-e881-4618-84f9-3c1acbafe9f6)
 
 # Architektura logiczna - struktura
-![Components](https://github.com/user-attachments/assets/6af6e65f-520f-4842-b996-9e7a79e06755)
-![ComponentInterfaces](https://github.com/user-attachments/assets/cba8c990-1b83-4e2a-aa57-4b19956e1a2d)
+![Components](https://github.com/user-attachments/assets/d4bed296-c26b-4c19-976d-ebd286cc51e1)
+![ComponentInterfaces](https://github.com/user-attachments/assets/58ae1dd5-c008-4254-8da9-13efc75cb3f8)
 
 # Architektura logiczna - dynamika
 ## UC 34 - Zmienienie statusu zamówienia
-![UC 34 - Zmienienie statusu zamówienia](https://github.com/user-attachments/assets/2d5b9b0d-a81f-4d97-9e6a-fea90e7cf816)
+![UC 34 - Zmienienie statusu zamówienia](https://github.com/user-attachments/assets/11913896-288a-4105-ae15-a93d44a6ca0f)
 
 ## UC 42 - Wyświetlenie szczegółów zamówienia
-![UC 42 - Wyświetlenie szczegółów zamówienia](https://github.com/user-attachments/assets/f4c3d17d-3e61-43d6-9f96-5fa410b5c858)
+![UC 42 - Wyświetlenie szczegółów zamówienia](https://github.com/user-attachments/assets/8a425c4e-f6b4-434f-aa09-e2295b879a21)
 
 ## UC 27 - Wyświetlenie listy własnych ofert kateringowych
-![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/12fe4d86-4169-4c8a-9c01-758dacdc0f1c)
+![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/9a722079-8cdf-47e1-883f-99be6f48d823)
 
 ## UC 28 - Usunięcie istniejącego posiłku
-![UC 28 - Usunięcie istniejącego posiłku](https://github.com/user-attachments/assets/21b33335-8879-442b-80b2-1ac28fe53430)
+![UC 28 - Usunięcie istniejącego posiłku](https://github.com/user-attachments/assets/6ff8c8a1-1c5e-45e1-8629-be76b14cb9d9)
 
-##UC 29 - Dodanie nowego posiłku
-![UC 29 - Dodanie nowego posiłku](https://github.com/user-attachments/assets/460e6a8e-a5ab-452b-8ac6-00f69fc7a312)
+## UC 29 - Dodanie nowego posiłku
+![UC 29 - Dodanie nowego posiłku](https://github.com/user-attachments/assets/affe1b23-93c3-49da-9e74-3b464b49bc57)
 
-##UC 30 - Edycja istniejącego posiłku
-![UC 30 - Edycja istniejacego posilku](https://github.com/user-attachments/assets/dac5ee51-3bef-4e21-aa49-b51596d64de5)
+## UC 30 - Edycja istniejącego posiłku
+![UC 30 - Edycja istniejacego posilku](https://github.com/user-attachments/assets/9ea623d9-f111-4e47-8435-10ff73800b85)
 
-##UC 31 - Wyświetlenie listy zamówień 
-![UC 31 - Wyswietlenie listy zamowien](https://github.com/user-attachments/assets/0008ca85-e02e-46f2-923e-7bc95a7543bc)
+## UC 31 - Wyświetlenie listy zamówień 
+![UC 31 - Wyswietlenie listy zamowien](https://github.com/user-attachments/assets/1166dc03-7fa0-4ab0-8863-75f5ab650a4e)
 
-##UC 32 - Wyświetlenie zamówień historycznych
-![UC 32 - Wyswietlenie zamowien historycznych](https://github.com/user-attachments/assets/bceb2f58-605a-42b7-8278-17be1076dbd5)
+## UC 32 - Wyświetlenie zamówień historycznych
+![UC 32 - Wyswietlenie zamowien historycznych](https://github.com/user-attachments/assets/269a89b2-d399-449a-b1e9-5b59474c4cc8)
+
 
  
