@@ -12,6 +12,11 @@
 ## UC 42 - Wyświetlenie szczegółów zamówienia
 ![UC 42 - Wyświetlenie szczegółów zamówienia](https://github.com/user-attachments/assets/8a425c4e-f6b4-434f-aa09-e2295b879a21)
 
+## UC 42 - Backend
+![image](https://github.com/user-attachments/assets/67a3cf95-a869-4278-9f6d-27995aff411c)
+![image](https://github.com/user-attachments/assets/3c7a4765-f8c3-434b-960e-29164fd0a6b0)
+
+
 ## UC 27 - Wyświetlenie listy własnych ofert kateringowych
 ![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/46b54582-a0bf-481f-afdc-31758a46d5dc)
 
