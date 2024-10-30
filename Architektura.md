@@ -15,6 +15,10 @@
 ## UC 27 - Wyświetlenie listy własnych ofert kateringowych
 ![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/46b54582-a0bf-481f-afdc-31758a46d5dc)
 
+### UC 27 - Backend
+![diagram klas](https://github.com/user-attachments/assets/e1e63c04-3964-4548-a4df-7c228b597325)
+![diagram sekwencji](https://github.com/user-attachments/assets/da1d3510-ab2a-43af-b312-c900edefc21a)
+
 
 ## UC 28 - Usunięcie istniejącego posiłku
 ![UC 28 - Usunięcie istniejącego posiłku](https://github.com/user-attachments/assets/6ff8c8a1-1c5e-45e1-8629-be76b14cb9d9)
