@@ -13,7 +13,8 @@
 ![UC 42 - Wyświetlenie szczegółów zamówienia](https://github.com/user-attachments/assets/8a425c4e-f6b4-434f-aa09-e2295b879a21)
 
 ## UC 27 - Wyświetlenie listy własnych ofert kateringowych
-![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/9a722079-8cdf-47e1-883f-99be6f48d823)
+![UC 27 - Wyświetlenie listy własnych ofert kateringowych](https://github.com/user-attachments/assets/46b54582-a0bf-481f-afdc-31758a46d5dc)
+
 
 ## UC 28 - Usunięcie istniejącego posiłku
 ![UC 28 - Usunięcie istniejącego posiłku](https://github.com/user-attachments/assets/6ff8c8a1-1c5e-45e1-8629-be76b14cb9d9)
