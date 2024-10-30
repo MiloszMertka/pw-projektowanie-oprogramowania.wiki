@@ -17,12 +17,19 @@
 
 ## UC 28 - Usunięcie istniejącego posiłku
 ![UC 28 - Usunięcie istniejącego posiłku](https://github.com/user-attachments/assets/6ff8c8a1-1c5e-45e1-8629-be76b14cb9d9)
+![DeleteMealUC](https://github.com/user-attachments/assets/0fb4edb7-c0fb-44a4-972a-6e127078b9dc)
+![DeleteMealUCImpl](https://github.com/user-attachments/assets/849d9b9b-69b1-4f2e-925e-0c36def1c738)
+
 
 ## UC 29 - Dodanie nowego posiłku
 ![UC 29 - Dodanie nowego posiłku](https://github.com/user-attachments/assets/affe1b23-93c3-49da-9e74-3b464b49bc57)
+![CreateMealUCClass](https://github.com/user-attachments/assets/da833601-47a2-44ef-89a4-85db55d2595a)
+![CreateMealUC](https://github.com/user-attachments/assets/d041abe0-10c6-4e86-8260-628337b7818c)
 
 ## UC 30 - Edycja istniejącego posiłku
 ![UC 30 - Edycja istniejacego posilku](https://github.com/user-attachments/assets/9ea623d9-f111-4e47-8435-10ff73800b85)
+![EditMealUC](https://github.com/user-attachments/assets/5eff575c-0bad-4ca7-8cf6-28544a7be1d0)
+![EditMealUCSekw](https://github.com/user-attachments/assets/1afa9927-4e5c-49d8-8302-df4efad4e20d)
 
 ## UC 31 - Wyświetlenie listy zamówień 
 ![UC 31 - Wyswietlenie listy zamowien](https://github.com/user-attachments/assets/1166dc03-7fa0-4ab0-8863-75f5ab650a4e)
