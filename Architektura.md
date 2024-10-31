@@ -46,6 +46,8 @@
 
 ## UC 32 - Wyświetlenie zamówień historycznych
 ![UC 32 - Wyswietlenie zamowien historycznych](https://github.com/user-attachments/assets/269a89b2-d399-449a-b1e9-5b59474c4cc8)
+![UC-32-klasy](https://github.com/user-attachments/assets/ba75daa2-0a76-48d8-9c51-a7e579a4c139)
+![UC-32_nowy](https://github.com/user-attachments/assets/dc175a6f-abc3-4d3b-8fea-5a358174843b)
 
 
  
