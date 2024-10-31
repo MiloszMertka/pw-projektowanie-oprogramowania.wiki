@@ -33,9 +33,15 @@
 
 ## UC 29 - Dodanie nowego posiłku
 ![UC 29 - Dodanie nowego posiłku](https://github.com/user-attachments/assets/affe1b23-93c3-49da-9e74-3b464b49bc57)
+![diagram1_page-0001](https://github.com/user-attachments/assets/33594189-62e8-4879-a088-6fd06a99a75b)
+
+## UC 29 - Backend
+
 ![CreateMealUCClass](https://github.com/user-attachments/assets/da833601-47a2-44ef-89a4-85db55d2595a)
 ![CreateMealUC](https://github.com/user-attachments/assets/d041abe0-10c6-4e86-8260-628337b7818c)
-![diagram1_page-0001](https://github.com/user-attachments/assets/33594189-62e8-4879-a088-6fd06a99a75b)
+
+
+
 
 
 ## UC 30 - Edycja istniejącego posiłku
