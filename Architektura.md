@@ -1,5 +1,5 @@
 # Architektura fizyczna
-![Deployment](https://github.com/user-attachments/assets/b17fc376-e881-4618-84f9-3c1acbafe9f6)
+![Deployment](https://github.com/user-attachments/assets/10adcc23-4782-4b21-bc32-c5100915bd45)
 
 # Architektura logiczna - struktura
 ![Components](https://github.com/user-attachments/assets/d4bed296-c26b-4c19-976d-ebd286cc51e1)
