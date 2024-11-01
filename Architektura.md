@@ -4,7 +4,7 @@
 # Architektura logiczna - struktura
 ![Components](https://github.com/user-attachments/assets/d4bed296-c26b-4c19-976d-ebd286cc51e1)
 ![ClientComponents](https://github.com/user-attachments/assets/6b98f5ea-ad64-4217-ab33-d0c5671da89e)
-![ComponentInterfaces](https://github.com/user-attachments/assets/58ae1dd5-c008-4254-8da9-13efc75cb3f8)
+![ComponentInterfaces](https://github.com/user-attachments/assets/da9e8748-bfce-470e-9111-1c333263cca4)
 
 # Architektura logiczna - dynamika
 ## UC 34 - Zmienienie statusu zamówienia
