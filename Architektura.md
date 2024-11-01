@@ -61,10 +61,17 @@
 ![UC-32-klasy](https://github.com/user-attachments/assets/ba75daa2-0a76-48d8-9c51-a7e579a4c139)
 ![UC-32_nowy](https://github.com/user-attachments/assets/dc175a6f-abc3-4d3b-8fea-5a358174843b)
 
+## UC 43 - Wyświetlenie historycznych zamówień przez klienta
+![UC 43 - Wyświetlenie historycznych zamówień przez klienta](https://github.com/user-attachments/assets/31060222-e95a-465d-8841-ba094ae7369b)
+
 ## UC 45 - Dodanie opinii do zamówienia przez klienta
 ![UC 45 - Dodanie opinii do zamówienia przez klienta](https://github.com/user-attachments/assets/b60e4330-724a-4850-b1b6-3266bc5bee31)
 
 ## UC 47 - Złożenie reklamacji przez klienta
 ![UC 47 - Złożenie reklamacji przez klienta](https://github.com/user-attachments/assets/0a5aa3fb-93bf-45ae-b101-398fcba708a5)
+
+## UC 48 - Wyświetlenie listy posiłków przez klienta
+![UC 48 - Wyświetlenie listy posiłków przez klienta](https://github.com/user-attachments/assets/b01ac7dd-b5ca-4efc-9ec4-95e597044ef8)
+
 
  
