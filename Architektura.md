@@ -3,8 +3,9 @@
 
 # Architektura logiczna - struktura
 ![Components](https://github.com/user-attachments/assets/d4bed296-c26b-4c19-976d-ebd286cc51e1)
-![ClientComponents](https://github.com/user-attachments/assets/6b98f5ea-ad64-4217-ab33-d0c5671da89e)
-![ComponentInterfaces](https://github.com/user-attachments/assets/da9e8748-bfce-470e-9111-1c333263cca4)
+![ClientComponents](https://github.com/user-attachments/assets/e5b37702-25bd-42f6-9d31-53b141b13f68)
+![ComponentInterfaces](https://github.com/user-attachments/assets/f3e9a0c8-5b27-4552-bec6-4602954fa436)
+
 
 # Architektura logiczna - dynamika
 ## UC 34 - Zmienienie statusu zamówienia
@@ -73,5 +74,18 @@
 ## UC 48 - Wyświetlenie listy posiłków przez klienta
 ![UC 48 - Wyświetlenie listy posiłków przez klienta](https://github.com/user-attachments/assets/b01ac7dd-b5ca-4efc-9ec4-95e597044ef8)
 
+## UC 42 - Złożenie zamówienia przez klienta
+![UC 42 - Zlozenie zamowienia przez klienta](https://github.com/user-attachments/assets/34703de4-7966-41e7-a0f4-3dedc517fa3f)
 
- 
+## UC 44 - Wyświetlenie szczegółów zamówienia przez klienta
+![UC 44 - Wyswietlenie szczegolow zamowienia przez klienta](https://github.com/user-attachments/assets/365bd218-b6e8-4533-994a-fb31d525d05f)
+
+## UC 46 -  Modyfikacja zamówienia przez klienta
+![UC 46 - Modyfikacja zamowienia przez klienta](https://github.com/user-attachments/assets/317f5922-b60a-4519-b1ab-193e39e8c14e)
+
+## UC 49 - Wyświetlenie aktualnego statusu zamówienia przez klienta
+![UC 49 - Wyswietlenie aktualnego statusu zamowienia przez klienta](https://github.com/user-attachments/assets/36ae49fc-c8fa-424f-bde3-76ce2855dbed)
+
+## UC 50 - Dod
+![UC 50 - Dodanie posilku do koszyka](https://github.com/user-attachments/assets/8e365aac-13a5-45cd-9192-70aa4e267b3a)
+anie posiłku do koszyka 
