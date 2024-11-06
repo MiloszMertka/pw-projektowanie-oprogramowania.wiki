@@ -86,6 +86,6 @@
 ## UC 49 - Wyświetlenie aktualnego statusu zamówienia przez klienta
 ![UC 49 - Wyswietlenie aktualnego statusu zamowienia przez klienta](https://github.com/user-attachments/assets/36ae49fc-c8fa-424f-bde3-76ce2855dbed)
 
-## UC 50 - Dod
+## UC 50 - Dodanie posiłku do koszyka 
 ![UC 50 - Dodanie posilku do koszyka](https://github.com/user-attachments/assets/8e365aac-13a5-45cd-9192-70aa4e267b3a)
-anie posiłku do koszyka 
+
