@@ -11,6 +11,11 @@
 ## UC 34 - Zmienienie statusu zamówienia
 ![UC 34 - Zmienienie statusu zamówienia](https://github.com/user-attachments/assets/11913896-288a-4105-ae15-a93d44a6ca0f)
 
+## UC 34 - Backend
+![image](https://github.com/user-attachments/assets/eb5324be-d965-4ef3-8904-02c764474607)
+![image](https://github.com/user-attachments/assets/d1552220-097e-44e7-a0f4-3b0f5c771bd0)
+
+
 ## UC 42 - Wyświetlenie szczegółów zamówienia
 ![UC 42 - Wyświetlenie szczegółów zamówienia](https://github.com/user-attachments/assets/8a425c4e-f6b4-434f-aa09-e2295b879a21)
 
