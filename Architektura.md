@@ -89,6 +89,9 @@
 
 ## UC 48 - Wyświetlenie listy posiłków przez klienta
 ![UC 48 - Wyświetlenie listy posiłków przez klienta](https://github.com/user-attachments/assets/b01ac7dd-b5ca-4efc-9ec4-95e597044ef8)
+![UC 48 - Wyświetlenie listy posiłków przez klienta (front-end)1](https://github.com/user-attachments/assets/5e67ef08-b8e2-45a7-972f-27ac7c82a188)
+![UC 48 - Wyświetlenie listy posiłków przez klienta - sekwencji](https://github.com/user-attachments/assets/fae5401e-2c2b-415f-84a5-bbe182d847fb)
+
 
 ## UC 42 - Złożenie zamówienia przez klienta
 ![UC 42 - Zlozenie zamowienia przez klienta](https://github.com/user-attachments/assets/34703de4-7966-41e7-a0f4-3dedc517fa3f)
@@ -117,4 +120,7 @@
 
 ## UC 50 - Dodanie posiłku do koszyka 
 ![UC 50 - Dodanie posilku do koszyka](https://github.com/user-attachments/assets/8e365aac-13a5-45cd-9192-70aa4e267b3a)
+![UC 50 - Dodanie posiłku do koszyka (front-end)](https://github.com/user-attachments/assets/f4fbfb4c-58c0-4768-b41f-d9a56101d969)
+![UC 50 - Dodanie posilku do koszyka - sekwencji](https://github.com/user-attachments/assets/cf6ef347-1702-4838-b3f8-c7c4f9ccfd76)
+
 
