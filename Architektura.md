@@ -85,6 +85,7 @@
 
 ## UC 47 - Złożenie reklamacji przez klienta
 ![UC 47 - Złożenie reklamacji przez klienta](https://github.com/user-attachments/assets/0a5aa3fb-93bf-45ae-b101-398fcba708a5)
+![uc-47-reklamacja drawio](https://github.com/user-attachments/assets/bd1b5205-970a-41ba-9e41-796db66feda6)
 
 ## UC 48 - Wyświetlenie listy posiłków przez klienta
 ![UC 48 - Wyświetlenie listy posiłków przez klienta](https://github.com/user-attachments/assets/b01ac7dd-b5ca-4efc-9ec4-95e597044ef8)
@@ -111,6 +112,7 @@
 
 ## UC 49 - Wyświetlenie aktualnego statusu zamówienia przez klienta
 ![UC 49 - Wyswietlenie aktualnego statusu zamowienia przez klienta](https://github.com/user-attachments/assets/36ae49fc-c8fa-424f-bde3-76ce2855dbed)
+![uc-49-wyswietlenie-statusu drawio](https://github.com/user-attachments/assets/729fa4f8-61d6-43c0-9f2c-39c4d31c9a9e)
 
 ## UC 50 - Dodanie posiłku do koszyka 
 ![UC 50 - Dodanie posilku do koszyka](https://github.com/user-attachments/assets/8e365aac-13a5-45cd-9192-70aa4e267b3a)
