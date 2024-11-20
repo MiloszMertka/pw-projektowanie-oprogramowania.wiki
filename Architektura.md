@@ -85,6 +85,11 @@
 ## UC 44 - Wyświetlenie szczegółów zamówienia przez klienta
 ![UC 44 - Wyswietlenie szczegolow zamowienia przez klienta](https://github.com/user-attachments/assets/365bd218-b6e8-4533-994a-fb31d525d05f)
 
+## UC 44 - Backend
+![image](https://github.com/user-attachments/assets/bf465bad-dd7f-470e-8b06-673b3dd41fd7)
+![image](https://github.com/user-attachments/assets/545bb2c6-a655-4450-8a6e-4310b5cd35ee)
+
+
 ## UC 46 -  Modyfikacja zamówienia przez klienta
 ![UC 46 - Modyfikacja zamowienia przez klienta](https://github.com/user-attachments/assets/317f5922-b60a-4519-b1ab-193e39e8c14e)
 
