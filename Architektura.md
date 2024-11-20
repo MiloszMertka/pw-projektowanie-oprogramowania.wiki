@@ -117,6 +117,7 @@
 ## UC 49 - Wyświetlenie aktualnego statusu zamówienia przez klienta
 ![UC 49 - Wyswietlenie aktualnego statusu zamowienia przez klienta](https://github.com/user-attachments/assets/36ae49fc-c8fa-424f-bde3-76ce2855dbed)
 ![uc-49-wyswietlenie-statusu drawio](https://github.com/user-attachments/assets/729fa4f8-61d6-43c0-9f2c-39c4d31c9a9e)
+![UC-49-klasy drawio](https://github.com/user-attachments/assets/13126e5b-bbe1-4cf3-926d-81ee8bafa8e6)
 ![uc-49-wyswietlenie-statusu-zamowienia-czynnosci-klas](https://github.com/user-attachments/assets/f37596d2-15d7-4fa7-af61-fdc90c53968a)
 ![uc-49-status-zamowienia-klasy](https://github.com/user-attachments/assets/2e897a95-a723-4709-9809-fa916059a395)
 
