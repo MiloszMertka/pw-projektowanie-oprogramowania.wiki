@@ -70,6 +70,11 @@
 ## UC 43 - Wyświetlenie historycznych zamówień przez klienta
 ![UC 43 - Wyświetlenie historycznych zamówień przez klienta](https://github.com/user-attachments/assets/31060222-e95a-465d-8841-ba094ae7369b)
 
+### Backend
+![image](https://github.com/user-attachments/assets/5bc6f4f3-ece0-4cb9-a5cf-a82d3c26b0a1)
+![image](https://github.com/user-attachments/assets/b649c5fa-2d26-4399-bc2b-9a46ae7e3b79)
+
+
 ## UC 45 - Dodanie opinii do zamówienia przez klienta
 ![UC 45 - Dodanie opinii do zamówienia przez klienta](https://github.com/user-attachments/assets/b60e4330-724a-4850-b1b6-3266bc5bee31)
 
@@ -86,6 +91,12 @@
 
 ## UC 42 - Złożenie zamówienia przez klienta
 ![UC 42 - Zlozenie zamowienia przez klienta](https://github.com/user-attachments/assets/34703de4-7966-41e7-a0f4-3dedc517fa3f)
+
+### Backend
+![image](https://github.com/user-attachments/assets/8b04072e-a5b2-4ee5-a95e-233bbb67a343)
+![image](https://github.com/user-attachments/assets/bfa96d63-12b0-4fbd-903e-3f691ef85744)
+![image](https://github.com/user-attachments/assets/c4b2486b-afa8-4a9a-8d9f-1b805fdd8add)
+
 
 ## UC 44 - Wyświetlenie szczegółów zamówienia przez klienta
 ![UC 44 - Wyswietlenie szczegolow zamowienia przez klienta](https://github.com/user-attachments/assets/365bd218-b6e8-4533-994a-fb31d525d05f)
