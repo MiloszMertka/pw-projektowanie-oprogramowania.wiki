@@ -73,6 +73,11 @@
 ## UC 45 - Dodanie opinii do zamówienia przez klienta
 ![UC 45 - Dodanie opinii do zamówienia przez klienta](https://github.com/user-attachments/assets/b60e4330-724a-4850-b1b6-3266bc5bee31)
 
+## UC 45 - Backend
+![image](https://github.com/user-attachments/assets/9c5b95d8-79cf-4250-9174-ef3c32698519)
+![image](https://github.com/user-attachments/assets/d1a4075d-17e3-4149-8f74-63d67040a52c)
+
+
 ## UC 47 - Złożenie reklamacji przez klienta
 ![UC 47 - Złożenie reklamacji przez klienta](https://github.com/user-attachments/assets/0a5aa3fb-93bf-45ae-b101-398fcba708a5)
 
