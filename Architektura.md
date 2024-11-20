@@ -117,6 +117,7 @@
 ![UC 49 - Wyswietlenie aktualnego statusu zamowienia przez klienta](https://github.com/user-attachments/assets/36ae49fc-c8fa-424f-bde3-76ce2855dbed)
 ![uc-49-wyswietlenie-statusu drawio](https://github.com/user-attachments/assets/729fa4f8-61d6-43c0-9f2c-39c4d31c9a9e)
 ![uc-49-wyswietlenie-statusu-zamowienia-czynnosci-klas](https://github.com/user-attachments/assets/f37596d2-15d7-4fa7-af61-fdc90c53968a)
+![uc-49-status-zamowienia-klasy](https://github.com/user-attachments/assets/2e897a95-a723-4709-9809-fa916059a395)
 
 ## UC 50 - Dodanie posiłku do koszyka 
 ![UC 50 - Dodanie posilku do koszyka](https://github.com/user-attachments/assets/8e365aac-13a5-45cd-9192-70aa4e267b3a)
