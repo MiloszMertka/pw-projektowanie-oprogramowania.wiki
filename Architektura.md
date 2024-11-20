@@ -86,6 +86,7 @@
 ## UC 47 - Złożenie reklamacji przez klienta
 ![UC 47 - Złożenie reklamacji przez klienta](https://github.com/user-attachments/assets/0a5aa3fb-93bf-45ae-b101-398fcba708a5)
 ![uc-47-reklamacja drawio](https://github.com/user-attachments/assets/bd1b5205-970a-41ba-9e41-796db66feda6)
+![UC-47-klasy drawio](https://github.com/user-attachments/assets/965a568c-7fb3-4c3c-9de4-ae7d6af95a1b)
 
 ## UC 48 - Wyświetlenie listy posiłków przez klienta
 ![UC 48 - Wyświetlenie listy posiłków przez klienta](https://github.com/user-attachments/assets/b01ac7dd-b5ca-4efc-9ec4-95e597044ef8)
